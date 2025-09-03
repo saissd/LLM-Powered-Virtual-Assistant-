@@ -1,0 +1,1 @@
+This folder holds knowledge documents. Add .txt files here.
